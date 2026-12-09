@@ -4,8 +4,8 @@
     "name": "asdyameb-ui"
   },
   "metadata": {
-    "description": "150 ميزة (مهارة) لـ Claude في 15 مجموعة",
-    "version": "1.0.0"
+    "description": "1150 مهارة لـ Claude في 55 مجموعة",
+    "version": "2.0.0"
   },
   "plugins": [
     {
@@ -96,6 +96,246 @@
       "name": "university-student",
       "source": "./plugins/university-student",
       "description": "مهارات تساعد الطلاب الجامعيين: البحوث، التقارير، العروض، المذاكرة، المعدل، المنح، التدريب، وإدارة الوقت.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "business-strategy",
+      "source": "./plugins/business-strategy",
+      "description": "25 مهارة في إدارة الأعمال: الاستراتيجية.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "business-finance",
+      "source": "./plugins/business-finance",
+      "description": "25 مهارة في إدارة الأعمال: المالية.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "business-operations",
+      "source": "./plugins/business-operations",
+      "description": "25 مهارة في إدارة الأعمال: العمليات.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "business-hr",
+      "source": "./plugins/business-hr",
+      "description": "25 مهارة في إدارة الأعمال: الموارد البشرية والقيادة.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "teachers-planning",
+      "source": "./plugins/teachers-planning",
+      "description": "25 مهارة في المدرسون: التخطيط والتدريس.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "teachers-assessment",
+      "source": "./plugins/teachers-assessment",
+      "description": "25 مهارة في المدرسون: التقويم والاختبارات.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "teachers-classroom",
+      "source": "./plugins/teachers-classroom",
+      "description": "25 مهارة في المدرسون: إدارة الفصل والتواصل.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "teachers-edtech",
+      "source": "./plugins/teachers-edtech",
+      "description": "25 مهارة في المدرسون: التقنية والتطوير المهني.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "eng-civil",
+      "source": "./plugins/eng-civil",
+      "description": "25 مهارة في المهندسون: الهندسة المدنية والإنشاءات.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "eng-mech-elec",
+      "source": "./plugins/eng-mech-elec",
+      "description": "25 مهارة في المهندسون: الميكانيكا والكهرباء.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "eng-industrial",
+      "source": "./plugins/eng-industrial",
+      "description": "25 مهارة في المهندسون: الهندسة العامة والصناعية.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "eng-project-career",
+      "source": "./plugins/eng-project-career",
+      "description": "25 مهارة في المهندسون: إدارة المشاريع والمسار المهني.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "design-uiux",
+      "source": "./plugins/design-uiux",
+      "description": "25 مهارة في المصممون: تجربة وواجهة المستخدم.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "design-interior",
+      "source": "./plugins/design-interior",
+      "description": "25 مهارة في المصممون: الداخلي والمعماري.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "design-product",
+      "source": "./plugins/design-product",
+      "description": "25 مهارة في المصممون: المنتجات والأزياء.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "design-business",
+      "source": "./plugins/design-business",
+      "description": "25 مهارة في المصممون: إدارة العمل والعلامة.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "graphics-social",
+      "source": "./plugins/graphics-social",
+      "description": "25 مهارة في الجرافيكس: وسائل التواصل والمناسبات.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "graphics-print",
+      "source": "./plugins/graphics-print",
+      "description": "25 مهارة في الجرافيكس: المطبوعات.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "graphics-illustration-motion",
+      "source": "./plugins/graphics-illustration-motion",
+      "description": "25 مهارة في الجرافيكس: الرسم والحركة.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "graphics-tools-ai",
+      "source": "./plugins/graphics-tools-ai",
+      "description": "25 مهارة في الجرافيكس: البرامج والذكاء الاصطناعي.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "infosys-analysis",
+      "source": "./plugins/infosys-analysis",
+      "description": "25 مهارة في نظم المعلومات: التحليل والمتطلبات.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "infosys-data",
+      "source": "./plugins/infosys-data",
+      "description": "25 مهارة في نظم المعلومات: البيانات وذكاء الأعمال.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "infosys-infra-security",
+      "source": "./plugins/infosys-infra-security",
+      "description": "25 مهارة في نظم المعلومات: البنية التحتية والأمن.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "infosys-academic-career",
+      "source": "./plugins/infosys-academic-career",
+      "description": "25 مهارة في نظم المعلومات: الدراسة والمهنة وإدارة المشاريع.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "agents-design",
+      "source": "./plugins/agents-design",
+      "description": "25 مهارة في بناء الوكلاء: التصميم والأنماط.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "agents-build",
+      "source": "./plugins/agents-build",
+      "description": "25 مهارة في بناء الوكلاء: الأطر والتنفيذ.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "agents-ops",
+      "source": "./plugins/agents-ops",
+      "description": "25 مهارة في بناء الوكلاء: الاختبار والتشغيل.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "agents-business",
+      "source": "./plugins/agents-business",
+      "description": "25 مهارة في بناء الوكلاء: الأعمال والقطاعات.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "rag-design",
+      "source": "./plugins/rag-design",
+      "description": "25 مهارة في الراج RAG: التصميم.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "rag-build",
+      "source": "./plugins/rag-build",
+      "description": "25 مهارة في الراج RAG: البناء.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "rag-eval",
+      "source": "./plugins/rag-eval",
+      "description": "25 مهارة في الراج RAG: التقييم والتحسين.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "rag-apps",
+      "source": "./plugins/rag-apps",
+      "description": "25 مهارة في الراج RAG: التطبيقات.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ai-ml",
+      "source": "./plugins/ai-ml",
+      "description": "25 مهارة في الذكاء الاصطناعي: تعلم الآلة.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ai-deep-learning",
+      "source": "./plugins/ai-deep-learning",
+      "description": "25 مهارة في الذكاء الاصطناعي: التعلم العميق واللغة والرؤية.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ai-llm",
+      "source": "./plugins/ai-llm",
+      "description": "25 مهارة في الذكاء الاصطناعي: النماذج اللغوية الكبيرة.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ai-strategy-ethics",
+      "source": "./plugins/ai-strategy-ethics",
+      "description": "25 مهارة في الذكاء الاصطناعي: الاستراتيجية والحوكمة والمسار المهني.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "jobs-search",
+      "source": "./plugins/jobs-search",
+      "description": "25 مهارة في الوظائف: البحث والتقديم.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "jobs-interviews",
+      "source": "./plugins/jobs-interviews",
+      "description": "25 مهارة في الوظائف: المقابلات والعروض.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "jobs-workplace",
+      "source": "./plugins/jobs-workplace",
+      "description": "25 مهارة في الوظائف: بيئة العمل والحقوق.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "jobs-roles",
+      "source": "./plugins/jobs-roles",
+      "description": "25 مهارة في الوظائف: المسارات حسب المجال.",
       "version": "1.0.0"
     }
   ]
