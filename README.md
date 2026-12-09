@@ -1,6 +1,6 @@
 # my-claude-features
 
-**100 ميزة (مهارة) لـ Claude** في 10 مجموعات، بالعربية.
+**150 ميزة (مهارة) لـ Claude** في 15 مجموعة، بالعربية.
 
 | # | المجموعة | المجلد |
 |---|---|---|
@@ -14,6 +14,11 @@
 | 8 | اللغة العربية والترجمة | `plugins/arabic-language` |
 | 9 | الأعمال والتسويق | `plugins/business-marketing` |
 | 10 | التعليم والتعلم | `plugins/learning-education` |
+| 11 | البرمجة المتقدمة | `plugins/coding-pro` |
+| 12 | تطوير الويب والتطبيقات | `plugins/web-mobile-dev` |
+| 13 | وكلاء البرمجة: Codex و Claude Code | `plugins/ai-coding-agents` |
+| 14 | طالب علوم الحاسب | `plugins/cs-student` |
+| 15 | الطالب الجامعي | `plugins/university-student` |
 
 القائمة الكاملة في [FEATURES.md](FEATURES.md).
 
@@ -42,7 +47,7 @@ asdyameb-ui/my-claude-features
 ## البنية
 
 ```
-.claude-plugin/marketplace.json      ← يجمع المجموعات العشر
+.claude-plugin/marketplace.json      ← يجمع المجموعات الخمس عشرة
 plugins/<group>/.claude-plugin/plugin.json
 plugins/<group>/skills/<skill>/SKILL.md   ← كل ميزة
 ```

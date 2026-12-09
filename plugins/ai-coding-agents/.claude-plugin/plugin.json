@@ -1,0 +1,8 @@
+{
+  "name": "ai-coding-agents",
+  "description": "مهارات للعمل مع وكلاء البرمجة بالذكاء الاصطناعي مثل OpenAI Codex و Claude Code: كتابة الأوامر، ملفات التعليمات، مراجعة المخرجات، وسير العمل.",
+  "version": "1.0.0",
+  "author": {
+    "name": "asdyameb-ui"
+  }
+}

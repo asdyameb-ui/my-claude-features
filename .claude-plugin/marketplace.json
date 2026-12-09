@@ -4,7 +4,7 @@
     "name": "asdyameb-ui"
   },
   "metadata": {
-    "description": "100 ميزة (مهارة) لـ Claude في 10 مجموعات",
+    "description": "150 ميزة (مهارة) لـ Claude في 15 مجموعة",
     "version": "1.0.0"
   },
   "plugins": [
@@ -66,6 +66,36 @@
       "name": "learning-education",
       "source": "./plugins/learning-education",
       "description": "مهارات التعلم: شرح المفاهيم، الاختبارات، البطاقات، الدورات، حل المسائل، ومسارات التعلم.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "coding-pro",
+      "source": "./plugins/coding-pro",
+      "description": "مهارات برمجة متقدمة: الخوارزميات، الأداء، الأمان، التصميم المعماري، Docker، CI/CD، وتحويل الكود بين اللغات.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "web-mobile-dev",
+      "source": "./plugins/web-mobile-dev",
+      "description": "مهارات تطوير الويب والجوال: HTML/CSS، JavaScript، React، Node.js، Flutter، قواعد البيانات، والنشر.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "ai-coding-agents",
+      "source": "./plugins/ai-coding-agents",
+      "description": "مهارات للعمل مع وكلاء البرمجة بالذكاء الاصطناعي مثل OpenAI Codex و Claude Code: كتابة الأوامر، ملفات التعليمات، مراجعة المخرجات، وسير العمل.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "cs-student",
+      "source": "./plugins/cs-student",
+      "description": "مهارات لطلاب علوم وهندسة الحاسب: هياكل البيانات، أنظمة التشغيل، الشبكات، قواعد البيانات، المشاريع، ومسائل البرمجة التنافسية.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "university-student",
+      "source": "./plugins/university-student",
+      "description": "مهارات تساعد الطلاب الجامعيين: البحوث، التقارير، العروض، المذاكرة، المعدل، المنح، التدريب، وإدارة الوقت.",
       "version": "1.0.0"
     }
   ]

@@ -1,4 +1,4 @@
-# فهرس الميزات المئة
+# فهرس الميزات (150)
 
 ## 1. رسالة الماجستير: Machine Unlearning في نماذج اللغة الكبيرة (`thesis-machine-unlearning`)
 
@@ -149,4 +149,79 @@
 98. **lesson-plan**: إعداد خطة درس للمعلمين
 99. **book-summary**: تلخيص الكتب وأهم أفكارها
 100. **learning-path**: بناء مسار تعلم لمهارة جديدة
+
+## 11. البرمجة المتقدمة (`coding-pro`)
+
+مهارات برمجة متقدمة: الخوارزميات، الأداء، الأمان، التصميم المعماري، Docker، CI/CD، وتحويل الكود بين اللغات.
+
+101. **algorithm-designer**: تصميم وتحليل الخوارزميات وتعقيدها الزمني والمكاني
+102. **performance-optimizer**: تحسين أداء الكود واكتشاف الاختناقات
+103. **secure-coding**: البرمجة الآمنة ومراجعة الثغرات الشائعة
+104. **software-architecture**: تصميم بنية الأنظمة البرمجية
+105. **design-patterns**: شرح وتطبيق أنماط التصميم
+106. **docker-helper**: كتابة Dockerfile و docker-compose وحل مشكلاتها
+107. **ci-cd-pipeline**: إعداد التكامل والنشر المستمر
+108. **code-translator**: تحويل الكود من لغة برمجة إلى أخرى
+109. **regex-builder**: كتابة وشرح التعابير النمطية
+110. **shell-scripting**: كتابة سكربتات Bash و PowerShell لأتمتة المهام
+
+## 12. تطوير الويب والتطبيقات (`web-mobile-dev`)
+
+مهارات تطوير الويب والجوال: HTML/CSS، JavaScript، React، Node.js، Flutter، قواعد البيانات، والنشر.
+
+111. **html-css-builder**: بناء صفحات ويب بـ HTML و CSS متجاوبة وتدعم العربية
+112. **javascript-helper**: حل مشكلات JavaScript و TypeScript
+113. **react-developer**: بناء واجهات React و Next.js
+114. **nodejs-backend**: تطوير الخوادم بـ Node.js و Express
+115. **flutter-mobile**: تطوير تطبيقات الجوال بـ Flutter و Dart
+116. **database-design**: تصميم قواعد البيانات SQL و NoSQL
+117. **auth-implementation**: تنفيذ تسجيل الدخول والمصادقة
+118. **web-deployment**: نشر المواقع والتطبيقات
+119. **api-integration**: ربط التطبيقات بواجهات خارجية
+120. **frontend-debugging**: تشخيص مشكلات الواجهة الأمامية
+
+## 13. وكلاء البرمجة: Codex و Claude Code (`ai-coding-agents`)
+
+مهارات للعمل مع وكلاء البرمجة بالذكاء الاصطناعي مثل OpenAI Codex و Claude Code: كتابة الأوامر، ملفات التعليمات، مراجعة المخرجات، وسير العمل.
+
+121. **codex-task-writer**: كتابة مهام واضحة لوكيل Codex أو أي وكيل برمجة
+122. **agents-md-writer**: كتابة ملفات تعليمات المستودع للوكلاء AGENTS.md و CLAUDE.md
+123. **agent-output-reviewer**: مراجعة الكود الذي كتبه وكيل ذكاء اصطناعي قبل دمجه
+124. **codex-vs-claude-code**: مقارنة أدوات وكلاء البرمجة
+125. **prompt-to-spec**: تحويل فكرة غامضة إلى مواصفات برمجية واضحة
+126. **pr-description-writer**: كتابة وصف طلب الدمج ورسائل commit
+127. **legacy-code-explainer**: شرح كود قديم أو مستودع غير مألوف
+128. **test-driven-agent**: تطوير موجه بالاختبارات مع وكلاء البرمجة
+129. **bug-report-writer**: كتابة تقرير خطأ واضح لوكيل أو مطور
+130. **ai-pair-programming**: البرمجة الزوجية مع الذكاء الاصطناعي بخطوات صغيرة
+
+## 14. طالب علوم الحاسب (`cs-student`)
+
+مهارات لطلاب علوم وهندسة الحاسب: هياكل البيانات، أنظمة التشغيل، الشبكات، قواعد البيانات، المشاريع، ومسائل البرمجة التنافسية.
+
+131. **data-structures-tutor**: شرح هياكل البيانات بالأمثلة والكود
+132. **operating-systems-tutor**: شرح مفاهيم أنظمة التشغيل
+133. **networking-tutor**: شرح شبكات الحاسب
+134. **database-course-tutor**: مساعدة في مادة قواعد البيانات
+135. **oop-tutor**: شرح البرمجة الكائنية
+136. **competitive-programming**: حل مسائل البرمجة التنافسية و LeetCode
+137. **graduation-project-cs**: التخطيط لمشروع التخرج في الحاسب
+138. **uml-diagrams**: رسم مخططات UML
+139. **discrete-math-tutor**: شرح الرياضيات المتقطعة
+140. **lab-report-cs**: كتابة تقارير المعامل البرمجية
+
+## 15. الطالب الجامعي (`university-student`)
+
+مهارات تساعد الطلاب الجامعيين: البحوث، التقارير، العروض، المذاكرة، المعدل، المنح، التدريب، وإدارة الوقت.
+
+141. **research-paper-student**: كتابة بحث جامعي من الفكرة إلى المراجع
+142. **assignment-planner**: تخطيط الواجبات والمواعيد النهائية
+143. **lecture-notes-organizer**: تنظيم وتلخيص ملاحظات المحاضرات
+144. **gpa-calculator**: حساب المعدل الجامعي والتخطيط لرفعه
+145. **student-presentation**: تحضير عرض تقديمي جامعي وإلقائه
+146. **group-project-manager**: إدارة المشاريع الجماعية في الجامعة
+147. **scholarship-application**: التقديم على المنح والقبولات الدراسية
+148. **internship-finder**: البحث عن التدريب التعاوني والصيفي
+149. **exam-anxiety-coach**: التعامل مع ضغط الاختبارات وتنظيم المذاكرة
+150. **academic-email-professor**: كتابة رسائل للدكاترة والجهات الأكاديمية
 
