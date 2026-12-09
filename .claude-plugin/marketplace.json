@@ -1,0 +1,72 @@
+{
+  "name": "my-claude-features",
+  "owner": {
+    "name": "asdyameb-ui"
+  },
+  "metadata": {
+    "description": "100 ميزة (مهارة) لـ Claude في 10 مجموعات",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "thesis-machine-unlearning",
+      "source": "./plugins/thesis-machine-unlearning",
+      "description": "مهارات بحثية لرسالة ماجستير في Machine Unlearning for Large Language Models: مراجعة الأدبيات، الطرق، التقييم، التجارب، والكتابة.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "research-workflow",
+      "source": "./plugins/research-workflow",
+      "description": "مهارات تستفيد من ميزات Claude المدفوعة: البحث المتقدم، المشاريع، الملفات الطويلة، التفكير الموسع، Google Drive، والتحليل بالكود.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "programming",
+      "source": "./plugins/programming",
+      "description": "مهارات برمجية: مراجعة الكود، إصلاح الأخطاء، Python، تعلم الآلة، Git، APIs، قواعد البيانات، الاختبارات.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "graphics-design",
+      "source": "./plugins/graphics-design",
+      "description": "مهارات تصميم: الشعارات، الألوان، الخطوط العربية، تصاميم السوشيال ميديا، الإنفوجرافيك، الملصقات، الواجهات، وأوامر توليد الصور.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "saudi-jobs",
+      "source": "./plugins/saudi-jobs",
+      "description": "مهارات للبحث عن عمل في المملكة العربية السعودية: السيرة الذاتية، المنصات، المقابلات، نطاقات، العمل الحر، والوظائف الحكومية.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "data-analysis",
+      "source": "./plugins/data-analysis",
+      "description": "مهارات تحليل البيانات: استكشاف الملفات، التنظيف، الإحصاء، الرسوم، Excel، الاستبانات، والتقارير.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "productivity",
+      "source": "./plugins/productivity",
+      "description": "مهارات الإنتاجية: التخطيط الأسبوعي، الاجتماعات، البريد، تقسيم المهام، الأهداف، واتخاذ القرار.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "arabic-language",
+      "source": "./plugins/arabic-language",
+      "description": "مهارات اللغة العربية: التدقيق، الترجمة، الخطابات الرسمية، التلخيص، القواعد، وكتابة المحتوى.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "business-marketing",
+      "source": "./plugins/business-marketing",
+      "description": "مهارات الأعمال: خطط العمل، دراسة السوق، التسويق، الإعلانات، التسعير، وتأسيس المشاريع في السعودية.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "learning-education",
+      "source": "./plugins/learning-education",
+      "description": "مهارات التعلم: شرح المفاهيم، الاختبارات، البطاقات، الدورات، حل المسائل، ومسارات التعلم.",
+      "version": "1.0.0"
+    }
+  ]
+}

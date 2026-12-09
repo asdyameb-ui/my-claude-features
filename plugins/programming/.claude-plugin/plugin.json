@@ -1,0 +1,8 @@
+{
+  "name": "programming",
+  "description": "مهارات برمجية: مراجعة الكود، إصلاح الأخطاء، Python، تعلم الآلة، Git، APIs، قواعد البيانات، الاختبارات.",
+  "version": "1.0.0",
+  "author": {
+    "name": "asdyameb-ui"
+  }
+}
