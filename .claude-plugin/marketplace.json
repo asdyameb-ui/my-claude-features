@@ -4,7 +4,7 @@
     "name": "asdyameb-ui"
   },
   "metadata": {
-    "description": "1250 مهارة لـ Claude في 59 مجموعة",
+    "description": "1350 مهارة لـ Claude في 63 مجموعة",
     "version": "2.0.0"
   },
   "plugins": [
@@ -366,6 +366,30 @@
       "name": "assistant-life-admin",
       "source": "./plugins/assistant-life-admin",
       "description": "25 مهارة في المساعد الشخصي: البريد والتقويم والروتين.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "research-intelligence",
+      "source": "./plugins/research-intelligence",
+      "description": "25 مهارة في المعرفة والبحث والتفكير العميق.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "requirements-prompting",
+      "source": "./plugins/requirements-prompting",
+      "description": "25 مهارة في هندسة المتطلبات وبناء الأوامر.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "app-web-builder",
+      "source": "./plugins/app-web-builder",
+      "description": "25 مهارة في بناء التطبيقات والمواقع.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "wellbeing-advisory",
+      "source": "./plugins/wellbeing-advisory",
+      "description": "25 مهارة في الدعم النفسي والاستشارات الحياتية.",
       "version": "1.0.0"
     }
   ]

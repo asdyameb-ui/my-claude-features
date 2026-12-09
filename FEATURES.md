@@ -1,4 +1,4 @@
-# فهرس الميزات (1250)
+# فهرس الميزات (1350)
 
 ## kids-storybook
 
@@ -1439,4 +1439,116 @@
 1248. **gift-ideas-planner**: أفكار الهدايا والمناسبات
 1249. **home-maintenance-schedule**: جدول صيانة المنزل
 1250. **end-of-day-wrapup**: ملخص نهاية اليوم
+
+## 60. المعرفة والبحث والتفكير العميق (`research-intelligence`)
+
+1251. **first-principles**: التفكير من المبادئ الأولى
+1252. **socratic-questioning**: الأسئلة السقراطية
+1253. **steelman-arguments**: عرض أقوى حجج كل طرف
+1254. **fact-check**: التحقق من صحة المعلومة
+1255. **source-credibility**: تقييم مصداقية المصادر
+1256. **evidence-synthesis**: تركيب الأدلة من مصادر متعددة
+1257. **systematic-review-lite**: مراجعة منهجية مبسطة
+1258. **literature-matrix**: مصفوفة الأدبيات
+1259. **hypothesis-testing-thinking**: اختبار الفرضيات
+1260. **bayesian-reasoning**: التفكير الاحتمالي البايزي
+1261. **fermi-estimation**: تقدير فيرمي للأرقام
+1262. **root-question-finder**: اكتشاف السؤال الحقيقي
+1263. **mental-models**: النماذج الذهنية
+1264. **second-order-thinking**: التفكير في النتائج اللاحقة
+1265. **pre-mortem**: تحليل الفشل المسبق
+1266. **red-team-ideas**: نقد الأفكار بصرامة
+1267. **cognitive-bias-check**: فحص التحيزات المعرفية
+1268. **argument-mapping**: رسم خريطة الحجج
+1269. **knowledge-map**: خريطة معرفية لموضوع
+1270. **expert-briefing**: إحاطة الخبير في موضوع جديد
+1271. **compare-theories**: مقارنة النظريات والمدارس
+1272. **timeline-builder**: بناء خط زمني للأحداث
+1273. **data-claim-audit**: تدقيق الأرقام والإحصاءات
+1274. **uncertainty-communication**: التعبير عن عدم اليقين
+1275. **research-question-generator**: توليد أسئلة بحثية
+
+## 61. هندسة المتطلبات وبناء الأوامر (`requirements-prompting`)
+
+1276. **requirements-interview**: مقابلة استخراج المتطلبات
+1277. **vague-to-spec**: تحويل الطلب الغامض إلى مواصفات
+1278. **prd-writer**: كتابة وثيقة متطلبات المنتج PRD
+1279. **user-stories-invest**: قصص مستخدم بمعايير INVEST
+1280. **acceptance-gherkin**: معايير قبول بصيغة Given When Then
+1281. **moscow-prioritization**: ترتيب المتطلبات MoSCoW
+1282. **requirements-review**: مراجعة جودة المتطلبات
+1283. **edge-cases-finder**: اكتشاف الحالات الحدّية
+1284. **scope-definition**: تحديد النطاق وما خارجه
+1285. **mvp-scoper**: تحديد النسخة الأولى MVP
+1286. **jobs-to-be-done**: منهجية الوظائف المطلوب إنجازها
+1287. **prompt-builder-pro**: بناء أمر احترافي من الصفر
+1288. **prompt-improver**: تحسين أمر موجود
+1289. **system-prompt-designer**: تصميم تعليمات نظام لمساعد
+1290. **prompt-templates-library**: مكتبة قوالب أوامر
+1291. **few-shot-examples-builder**: بناء أمثلة للأوامر
+1292. **output-format-spec**: تحديد شكل المخرج بدقة
+1293. **prompt-test-cases**: حالات اختبار للأوامر
+1294. **prompt-for-images**: أوامر الصور الاحترافية
+1295. **prompt-for-code**: أوامر البرمجة الدقيقة
+1296. **prompt-for-research**: أوامر البحث العميق
+1297. **prompt-for-writing**: أوامر الكتابة والمحتوى
+1298. **arabic-prompting**: كتابة الأوامر بالعربية بكفاءة
+1299. **meta-prompting**: أوامر تولّد أوامر
+1300. **prompt-debugging**: تشخيص فشل الأمر
+
+## 62. بناء التطبيقات والمواقع (`app-web-builder`)
+
+1301. **app-idea-validator**: تقييم فكرة التطبيق
+1302. **app-blueprint**: المخطط الكامل للتطبيق
+1303. **tech-stack-advisor**: اختيار التقنيات المناسبة
+1304. **no-code-builder**: بناء تطبيق بدون برمجة
+1305. **landing-page-builder**: بناء صفحة هبوط كاملة
+1306. **portfolio-site-builder**: بناء موقع شخصي
+1307. **business-website-builder**: بناء موقع شركة
+1308. **ecommerce-store-builder**: بناء متجر إلكتروني
+1309. **booking-app-builder**: تطبيق حجوزات ومواعيد
+1310. **dashboard-app-builder**: تطبيق لوحة تحكم
+1311. **pwa-builder**: تطبيق ويب تقدمي PWA
+1312. **mobile-app-mvp**: نسخة أولية لتطبيق جوال
+1313. **backend-supabase-firebase**: خلفية جاهزة Supabase أو Firebase
+1314. **database-for-app**: قاعدة بيانات التطبيق
+1315. **payments-integration**: ربط بوابات الدفع
+1316. **user-auth-flow**: تسجيل الدخول والحسابات
+1317. **admin-panel**: لوحة الإدارة
+1318. **seo-setup**: تهيئة الموقع لمحركات البحث
+1319. **website-speed**: تسريع الموقع
+1320. **app-store-publish**: نشر التطبيق في المتاجر
+1321. **domain-hosting-setup**: النطاق والاستضافة
+1322. **website-arabic-rtl**: موقع عربي متكامل RTL
+1323. **app-testing-plan**: خطة اختبار التطبيق
+1324. **app-launch-plan**: خطة إطلاق التطبيق
+1325. **app-maintenance-plan**: خطة صيانة وتحديث التطبيق
+
+## 63. الدعم النفسي والاستشارات الحياتية (`wellbeing-advisory`)
+
+1326. **active-listening**: الاستماع والفضفضة الداعمة
+1327. **stress-relief**: التعامل مع الضغط النفسي
+1328. **anxiety-coping**: أساليب تهدئة القلق
+1329. **thought-record-cbt**: سجل الأفكار المعرفي
+1330. **negative-self-talk**: تغيير الحديث السلبي مع النفس
+1331. **breathing-exercises**: تمارين التنفس والاسترخاء
+1332. **sleep-hygiene**: تحسين النوم
+1333. **motivation-boost**: استعادة الدافعية
+1334. **grief-support**: الدعم عند الفقد والحزن
+1335. **loneliness-support**: التعامل مع الوحدة
+1336. **self-esteem-builder**: بناء الثقة بالنفس
+1337. **anger-management**: إدارة الغضب
+1338. **relationship-communication**: التواصل في العلاقات
+1339. **family-conflict-advice**: الخلافات الأسرية
+1340. **parenting-advice**: الاستشارات التربوية للوالدين
+1341. **student-stress**: ضغط الدراسة والاختبارات
+1342. **burnout-recovery**: التعافي من الاحتراق الوظيفي
+1343. **decision-coaching**: المساعدة في اتخاذ قرار مصيري
+1344. **life-goals-coaching**: تخطيط الحياة والأهداف
+1345. **habit-change**: تغيير العادات
+1346. **mindfulness-practice**: تمارين اليقظة الذهنية
+1347. **gratitude-journal**: يوميات الامتنان
+1348. **find-professional-help**: إيجاد مختص نفسي مناسب
+1349. **expat-life-advice**: استشارات الغربة والعيش في بلد آخر
+1350. **global-perspectives**: استشارة بمنظور عالمي متعدد الثقافات
 

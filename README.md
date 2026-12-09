@@ -1,6 +1,6 @@
 # my-claude-features
 
-**1258 ميزة (مهارة) لـ Claude** في 60 مجموعة، بالعربية.
+**1358 ميزة (مهارة) لـ Claude** في 64 مجموعة، بالعربية.
 
 > نصيحة: لا تثبّت كل المجموعات دفعة واحدة. ثبّت ما تحتاجه فقط ليبقى Claude سريعًا ودقيقًا في اختيار المهارة.
 
@@ -10,6 +10,10 @@
 | ⭐ | المساعد الشخصي: الكمبيوتر | `plugins/assistant-computer` |
 | ⭐ | المساعد الشخصي: المتصفح والمواقع | `plugins/assistant-web` |
 | ⭐ | المساعد الشخصي: البريد والتقويم والروتين | `plugins/assistant-life-admin` |
+| ⭐ | المعرفة والبحث والتفكير العميق | `plugins/research-intelligence` |
+| ⭐ | هندسة المتطلبات وبناء الأوامر | `plugins/requirements-prompting` |
+| ⭐ | بناء التطبيقات والمواقع | `plugins/app-web-builder` |
+| ⭐ | الدعم النفسي والاستشارات الحياتية | `plugins/wellbeing-advisory` |
 | ⭐ | قصص الأطفال المصورة: من الفكرة إلى PDF مقاس A5 جاهز للطباعة | `plugins/kids-storybook` |
 | 1 | رسالة الماجستير: Machine Unlearning في LLMs | `plugins/thesis-machine-unlearning` |
 | 2 | سير العمل البحثي في Claude | `plugins/research-workflow` |
