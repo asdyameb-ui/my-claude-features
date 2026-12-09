@@ -4,7 +4,7 @@
     "name": "asdyameb-ui"
   },
   "metadata": {
-    "description": "1150 مهارة لـ Claude في 55 مجموعة",
+    "description": "1250 مهارة لـ Claude في 59 مجموعة",
     "version": "2.0.0"
   },
   "plugins": [
@@ -342,6 +342,30 @@
       "name": "jobs-roles",
       "source": "./plugins/jobs-roles",
       "description": "25 مهارة في الوظائف: المسارات حسب المجال.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "assistant-phone",
+      "source": "./plugins/assistant-phone",
+      "description": "25 مهارة في المساعد الشخصي: الجوال.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "assistant-computer",
+      "source": "./plugins/assistant-computer",
+      "description": "25 مهارة في المساعد الشخصي: الكمبيوتر.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "assistant-web",
+      "source": "./plugins/assistant-web",
+      "description": "25 مهارة في المساعد الشخصي: المتصفح والمواقع.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "assistant-life-admin",
+      "source": "./plugins/assistant-life-admin",
+      "description": "25 مهارة في المساعد الشخصي: البريد والتقويم والروتين.",
       "version": "1.0.0"
     }
   ]

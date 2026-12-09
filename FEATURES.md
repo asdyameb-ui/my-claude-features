@@ -1,4 +1,4 @@
-# فهرس الميزات (1150)
+# فهرس الميزات (1250)
 
 ## kids-storybook
 
@@ -1327,4 +1327,116 @@
 1148. **masters-degree-decision**: قرار دراسة الماجستير
 1149. **phd-decision**: قرار دراسة الدكتوراه
 1150. **career-assessment**: تقييم الميول المهنية
+
+## 56. المساعد الشخصي: الجوال (`assistant-phone`)
+
+1151. **reminder-create**: إنشاء تذكير
+1152. **alarm-set**: ضبط منبه
+1153. **timer-set**: تشغيل مؤقت
+1154. **calendar-event-add**: إضافة موعد في التقويم
+1155. **calendar-event-move**: تغيير أو تأجيل موعد
+1156. **calendar-event-cancel**: إلغاء موعد
+1157. **calendar-today**: مواعيد اليوم
+1158. **calendar-week-overview**: مواعيد الأسبوع
+1159. **free-time-finder**: إيجاد وقت فراغ
+1160. **prayer-reminders**: تذكيرات أوقات الصلاة
+1161. **medication-reminders**: تذكيرات مواعيد الدواء
+1162. **water-break-reminders**: تذكيرات شرب الماء والراحة
+1163. **bill-due-reminders**: تذكيرات الفواتير
+1164. **birthday-reminders**: تذكيرات المناسبات وأعياد الميلاد
+1165. **study-session-timer**: جلسة مذاكرة بمؤقت
+1166. **location-now**: أين أنا الآن
+1167. **directions-to**: الاتجاهات إلى مكان
+1168. **nearby-places**: أماكن قريبة
+1169. **travel-time-check**: كم يستغرق الطريق
+1170. **text-message-draft**: كتابة مسودة رسالة نصية
+1171. **whatsapp-message-draft**: صياغة رسالة واتساب
+1172. **call-script**: تجهيز نص مكالمة
+1173. **voice-note-to-tasks**: تحويل الملاحظة الصوتية إلى مهام
+1174. **shopping-list-reminder**: قائمة تسوق مع تذكير
+1175. **morning-routine-phone**: روتين الصباح على الجوال
+
+## 57. المساعد الشخصي: الكمبيوتر (`assistant-computer`)
+
+1176. **files-organizer**: ترتيب الملفات في مجلدات
+1177. **downloads-cleanup**: تنظيف مجلد التنزيلات
+1178. **duplicate-file-finder**: إيجاد الملفات المكررة
+1179. **bulk-rename**: إعادة تسمية الملفات دفعة واحدة
+1180. **file-search**: البحث عن ملف في الجهاز
+1181. **pdf-merge-split**: دمج وتقسيم ملفات PDF
+1182. **convert-documents**: تحويل صيغ المستندات
+1183. **image-batch-resize**: تصغير الصور دفعة واحدة
+1184. **photos-organizer**: ترتيب الصور حسب التاريخ
+1185. **backup-folder**: نسخ احتياطي لمجلد مهم
+1186. **disk-space-report**: تقرير المساحة الممتلئة
+1187. **open-app-task**: فتح تطبيق وتنفيذ مهمة فيه
+1188. **screenshot-explain**: شرح ما يظهر على الشاشة
+1189. **desktop-settings-help**: تعديل إعدادات ويندوز
+1190. **wifi-troubleshoot**: حل مشكلة الإنترنت في الجهاز
+1191. **printer-setup**: إعداد الطابعة والطباعة
+1192. **slow-pc-check**: فحص بطء الجهاز
+1193. **startup-apps-cleanup**: تقليل البرامج التي تعمل مع التشغيل
+1194. **excel-task-runner**: تنفيذ مهمة في ملف Excel
+1195. **word-document-editor**: تعديل مستند Word
+1196. **powerpoint-quick-edit**: تعديل عرض PowerPoint
+1197. **desktop-notes**: ملاحظات وقوائم على الجهاز
+1198. **project-folder-setup**: إنشاء هيكل مجلدات لمشروع
+1199. **receipts-archive**: أرشفة الفواتير والإيصالات
+1200. **weekly-files-review**: مراجعة أسبوعية للملفات
+
+## 58. المساعد الشخصي: المتصفح والمواقع (`assistant-web`)
+
+1201. **web-form-filler**: تعبئة نموذج إلكتروني
+1202. **price-comparison**: مقارنة الأسعار بين المتاجر
+1203. **online-order-tracker**: تتبع الطلبات والشحنات
+1204. **flight-search**: البحث عن رحلات طيران
+1205. **hotel-search**: البحث عن فنادق
+1206. **appointment-booking-web**: حجز موعد من موقع
+1207. **government-portal-helper**: مساعدة في المواقع الحكومية
+1208. **bank-statement-reader**: قراءة كشف الحساب البنكي
+1209. **subscriptions-audit**: مراجعة الاشتراكات المدفوعة
+1210. **job-applications-web**: التقديم على الوظائف من المواقع
+1211. **university-portal-helper**: مساعدة في بوابة الجامعة
+1212. **course-registration**: تسجيل المواد الجامعية
+1213. **news-briefing**: ملخص الأخبار
+1214. **youtube-video-summary**: تلخيص فيديو يوتيوب
+1215. **article-reader**: قراءة وتلخيص مقال
+1216. **web-research-task**: بحث متعدد المواقع
+1217. **product-reviews-check**: فحص تقييمات منتج
+1218. **social-media-scheduler**: جدولة منشورات التواصل
+1219. **online-account-settings**: تعديل إعدادات حساب إلكتروني
+1220. **password-security-check**: فحص أمان الحسابات
+1221. **unsubscribe-newsletters**: إلغاء الاشتراك في النشرات
+1222. **online-forms-download**: تنزيل النماذج الرسمية
+1223. **coupon-finder**: البحث عن كوبونات وعروض
+1224. **recipe-finder**: البحث عن وصفة
+1225. **web-screenshot-report**: تقرير بلقطات من موقع
+
+## 59. المساعد الشخصي: البريد والتقويم والروتين (`assistant-life-admin`)
+
+1226. **daily-brief**: الملخص الصباحي اليومي
+1227. **inbox-triage**: فرز البريد الوارد
+1228. **email-reply-drafts**: مسودات الرد على البريد
+1229. **email-follow-ups**: متابعة الرسائل بلا رد
+1230. **meeting-scheduler**: ترتيب اجتماع مع آخرين
+1231. **meeting-prep-brief**: التحضير قبل الاجتماع
+1232. **meeting-notes-to-tasks**: تحويل محضر الاجتماع إلى مهام
+1233. **weekly-review**: المراجعة الأسبوعية
+1234. **weekly-planning**: تخطيط الأسبوع القادم
+1235. **task-inbox**: صندوق المهام الموحد
+1236. **deadline-tracker**: متابعة المواعيد النهائية
+1237. **personal-budget-monthly**: الميزانية الشهرية الشخصية
+1238. **expense-from-receipts**: تسجيل المصروفات من الإيصالات
+1239. **family-calendar**: تقويم العائلة
+1240. **travel-planner**: تخطيط رحلة كاملة
+1241. **packing-list**: قائمة تجهيز السفر
+1242. **documents-expiry-tracker**: متابعة انتهاء الوثائق
+1243. **health-appointments**: متابعة المواعيد الطبية
+1244. **habit-tracker**: متابعة العادات اليومية
+1245. **goals-monthly-review**: مراجعة الأهداف الشهرية
+1246. **drive-files-finder**: إيجاد ملف في Google Drive
+1247. **important-dates-digest**: ملخص التواريخ المهمة
+1248. **gift-ideas-planner**: أفكار الهدايا والمناسبات
+1249. **home-maintenance-schedule**: جدول صيانة المنزل
+1250. **end-of-day-wrapup**: ملخص نهاية اليوم
 
