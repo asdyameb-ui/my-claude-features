@@ -1,5 +1,18 @@
 # فهرس الميزات (1150)
 
+## kids-storybook
+
+صناعة كتب قصص أطفال مصورة بالعربية من الفكرة إلى PDF مقاس A5 جاهز للطباعة: شخصية ثابتة من صورة، قصة تربوية بلا وعظ، رسوم، ومراجعة.
+
+- **kids-storybook-creator**
+- **storybook-character-bible**
+- **storybook-image-prompts**
+- **storybook-page-planner**
+- **storybook-quality-review**
+- **storybook-svg-illustrator**
+- **values-scene-bank**
+- **values-story-writer**
+
 ## 1. رسالة الماجستير: Machine Unlearning في نماذج اللغة الكبيرة (`thesis-machine-unlearning`)
 
 1. **unlearning-literature-review**: مراجعة أدبيات Machine Unlearning للنماذج اللغوية الكبيرة

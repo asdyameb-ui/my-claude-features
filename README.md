@@ -1,11 +1,12 @@
 # my-claude-features
 
-**1150 ميزة (مهارة) لـ Claude** في 55 مجموعة، بالعربية.
+**1158 ميزة (مهارة) لـ Claude** في 56 مجموعة، بالعربية.
 
 > نصيحة: لا تثبّت كل المجموعات دفعة واحدة. ثبّت ما تحتاجه فقط ليبقى Claude سريعًا ودقيقًا في اختيار المهارة.
 
 | # | المجموعة | المجلد |
 |---|---|---|
+| ⭐ | قصص الأطفال المصورة: من الفكرة إلى PDF مقاس A5 جاهز للطباعة | `plugins/kids-storybook` |
 | 1 | رسالة الماجستير: Machine Unlearning في LLMs | `plugins/thesis-machine-unlearning` |
 | 2 | سير العمل البحثي في Claude | `plugins/research-workflow` |
 | 3 | البرمجة | `plugins/programming` |

@@ -9,6 +9,12 @@
   },
   "plugins": [
     {
+      "name": "kids-storybook",
+      "source": "./plugins/kids-storybook",
+      "description": "صناعة كتب قصص أطفال مصورة بالعربية من الفكرة إلى PDF مقاس A5 جاهز للطباعة: شخصية ثابتة من صورة، قصة تربوية بلا وعظ، رسوم، ومراجعة.",
+      "version": "1.0.0"
+    },
+    {
       "name": "thesis-machine-unlearning",
       "source": "./plugins/thesis-machine-unlearning",
       "description": "مهارات بحثية لرسالة ماجستير في Machine Unlearning for Large Language Models: مراجعة الأدبيات، الطرق، التقييم، التجارب، والكتابة.",
