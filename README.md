@@ -1,6 +1,8 @@
 # my-claude-features
 
-**1706 ميزة (مهارة) لـ Claude** في 78 مجموعة، بالعربية.
+**1706 قدرة لـ Claude** مجمّعة في **78 مهارة جامعة** (مهارة واحدة لكل مجموعة)، بالعربية.
+
+كل مهارة جامعة فيها فهرس قصير، وملف مستقل لكل قدرة في `references/`. يقرأ Claude الفهرس فقط في بداية المحادثة، ولا يفتح ملف القدرة إلا عند الحاجة، فيبقى سريعًا ودقيقًا.
 
 > نصيحة: لا تثبّت كل المجموعات دفعة واحدة. ثبّت ما تحتاجه فقط ليبقى Claude سريعًا ودقيقًا في اختيار المهارة.
 
@@ -116,7 +118,8 @@ asdyameb-ui/my-claude-features
 ```
 .claude-plugin/marketplace.json      ← يجمع كل المجموعات
 plugins/<group>/.claude-plugin/plugin.json
-plugins/<group>/skills/<skill>/SKILL.md   ← كل ميزة
+plugins/<group>/skills/<group>/SKILL.md          ← الفهرس
+plugins/<group>/skills/<group>/references/*.md   ← ملف لكل قدرة
 ```
 
-لإضافة ميزة جديدة: أنشئ مجلدًا داخل `skills/` فيه `SKILL.md` بنفس الشكل.
+لإضافة قدرة جديدة: أضف ملفًا في `references/` وسطرًا في جدول الفهرس.
