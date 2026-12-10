@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>قالب بداية: الصحراء الحديثة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Readex+Pro:wght@600;800&display=swap" rel="stylesheet">
+<style>
+/* ====== نظام التصميم: غيّر هذه القيم فقط لتغيير الهوية ====== */
+:root{
+  --bg:#F6EFE6; --surface:#FFFDF9; --ink:#2B2420; --ink-soft:#6B5E55;
+  --line:color-mix(in oklab,var(--ink) 12%,transparent);
+  --primary:#B5532E; --primary-ink:#fff; --accent:#1F6F6B;
+  --font-display:"Readex Pro",system-ui,sans-serif;
+  --font-body:"IBM Plex Sans Arabic",system-ui,sans-serif;
+  --step-0:clamp(1rem,.96rem + .2vw,1.1rem); --step-1:clamp(1.25rem,1.15rem + .5vw,1.45rem);
+  --step-3:clamp(1.95rem,1.6rem + 1.7vw,2.8rem); --step-4:clamp(2.3rem,1.6rem + 3.4vw,4.2rem);
+  --radius:14px; --ease:cubic-bezier(.2,.8,.2,1);
+  --shadow-1:0 1px 2px color-mix(in oklab,var(--ink) 8%,transparent),0 6px 18px color-mix(in oklab,var(--primary) 10%,transparent);
+  --shadow-2:0 2px 4px color-mix(in oklab,var(--ink) 6%,transparent),0 18px 44px color-mix(in oklab,var(--primary) 18%,transparent);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--step-0)/1.8 var(--font-body)}
+h1,h2,h3{font-family:var(--font-display);line-height:1.25;margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:24px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* شريط علوي */
+.nav{display:flex;align-items:center;justify-content:space-between;padding-block:20px}
+.brand{display:flex;align-items:center;gap:10px;font:800 1.2rem var(--font-display)}
+.brand i{width:34px;height:34px;border-radius:10px;background:conic-gradient(from 200deg,var(--primary),var(--accent),var(--primary));display:block}
+.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;color:var(--ink-soft);transition:color .2s var(--ease)}
+.nav ul a:hover{color:var(--ink)}
+
+/* أزرار */
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding-inline:22px;border-radius:999px;
+  font:600 1rem var(--font-body);text-decoration:none;border:0;cursor:pointer;
+  transition:transform .2s var(--ease),box-shadow .2s var(--ease),background .2s}
+.btn-primary{background:var(--primary);color:var(--primary-ink);box-shadow:var(--shadow-1)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-2)}
+.btn-ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn-ghost:hover{background:var(--surface)}
+.btn .arrow{transform:scaleX(-1)} /* سهم معكوس للعربية */
+
+/* البطل مع العنصر التوقيعي: قصّ منحني كالكثبان */
+.hero{position:relative;padding-block:72px 140px;overflow:hidden;isolation:isolate}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(60% 70% at 85% 10%,color-mix(in oklab,var(--primary) 22%,transparent),transparent 70%),
+             radial-gradient(50% 60% at 10% 90%,color-mix(in oklab,var(--accent) 18%,transparent),transparent 70%)}
+.hero::after{content:"";position:absolute;inset-inline:0;bottom:-1px;height:120px;background:var(--surface);
+  clip-path:path("M0,80 C240,10 480,120 720,60 C960,0 1200,90 1440,40 L1440,120 L0,120 Z");z-index:-1}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;padding:6px 14px;border-radius:999px;
+  background:color-mix(in oklab,var(--accent) 12%,transparent);color:var(--accent);font-weight:600;font-size:.9rem}
+.hero h1{font-size:var(--step-4);font-weight:800;max-width:14ch;margin-block:18px 16px}
+.hero h1 em{font-style:normal;color:var(--primary)}
+.hero p{color:var(--ink-soft);max-width:52ch;font-size:var(--step-1);line-height:1.75;margin:0 0 28px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+
+/* شبكة bento */
+.section{background:var(--surface);padding-block:56px 88px}
+.section h2{font-size:var(--step-3);margin-bottom:28px}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.card{background:var(--bg);border-radius:var(--radius);padding:26px;box-shadow:inset 0 0 0 1px var(--line);
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-2)}
+.card h3{font-size:var(--step-1);margin-bottom:8px}
+.card p{margin:0;color:var(--ink-soft)}
+.c-big{grid-column:span 4;background:linear-gradient(135deg,var(--primary),color-mix(in oklab,var(--primary) 60%,var(--accent)));color:#fff}
+.c-big p{color:color-mix(in oklab,#fff 85%,transparent)}
+.c-stat{grid-column:span 2;display:flex;flex-direction:column;justify-content:space-between}
+.c-stat b{font:800 3.2rem/1 var(--font-display);color:var(--accent);font-variant-numeric:tabular-nums}
+.c-3{grid-column:span 2}
+@media (max-width:820px){.bento{grid-template-columns:1fr}.c-big,.c-stat,.c-3{grid-column:auto}.nav ul{display:none}}
+
+footer{padding-block:28px;color:var(--ink-soft);font-size:.95rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <div class="brand"><i aria-hidden="true"></i>اسم المشروع</div>
+  <nav aria-label="القائمة الرئيسية"><ul><li><a href="#features">المزايا</a></li><li><a href="#">الأسعار</a></li><li><a href="#">تواصل</a></li></ul></nav>
+  <a class="btn btn-ghost" href="#">تسجيل الدخول</a>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">جديد · الإصدار الأول</span>
+    <h1>واجهة <em>تُشبه</em> مشروعك ولا تُشبه غيره</h1>
+    <p>قالب بداية مختبر بالعربية واتجاه من اليمين لليسار. غيّر متغيرات الألوان والخطوط في أعلى الملف لتحصل على هوية مختلفة تمامًا.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="#features">ابدأ الآن <span class="arrow" aria-hidden="true">→</span></a>
+      <a class="btn btn-ghost" href="#">شاهد مثالًا</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <h2>لماذا هذا التصميم مختلف؟</h2>
+    <div class="bento">
+      <article class="card c-big"><h3>عنصر توقيعي واضح</h3><p>قصّ منحني يشبه الكثبان يفصل الأقسام، وتدرّج رملي دافئ يعطي الهوية من أول نظرة.</p></article>
+      <article class="card c-stat"><p>تباين النص</p><b>AA</b></article>
+      <article class="card c-3"><h3>نظام تصميم</h3><p>ألوان وخطوط ومسافات من متغيرات موحدة.</p></article>
+      <article class="card c-3"><h3>عربي أولًا</h3><p>خصائص منطقية واتجاه صحيح وأسهم معكوسة.</p></article>
+      <article class="card c-3"><h3>تفاعل ناعم</h3><p>حركات قصيرة تحترم إعداد تقليل الحركة.</p></article>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">© اسم المشروع. صُمم بعناية.</footer>
+</body>
+</html>

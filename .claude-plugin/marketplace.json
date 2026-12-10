@@ -27,6 +27,12 @@
       "version": "1.0.0"
     },
     {
+      "name": "premium-ui-design",
+      "source": "./plugins/premium-ui-design",
+      "description": "تصميم واجهات حصرية ومميزة بالعربية: 12 اتجاهًا بصريًا، نظام تصميم، طباعة عربية، قائمة صقل، وقالب بداية مختبر.",
+      "version": "1.0.0"
+    },
+    {
       "name": "marketing-os",
       "source": "./plugins/marketing-os",
       "description": "نظام مدير التسويق والاستراتيجية وهندسة المتطلبات",
