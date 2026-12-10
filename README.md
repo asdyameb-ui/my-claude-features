@@ -1,6 +1,6 @@
 # my-claude-features
 
-**1358 ميزة (مهارة) لـ Claude** في 64 مجموعة، بالعربية.
+**1706 ميزة (مهارة) لـ Claude** في 78 مجموعة، بالعربية.
 
 > نصيحة: لا تثبّت كل المجموعات دفعة واحدة. ثبّت ما تحتاجه فقط ليبقى Claude سريعًا ودقيقًا في اختيار المهارة.
 
@@ -14,6 +14,20 @@
 | ⭐ | هندسة المتطلبات وبناء الأوامر | `plugins/requirements-prompting` |
 | ⭐ | بناء التطبيقات والمواقع | `plugins/app-web-builder` |
 | ⭐ | الدعم النفسي والاستشارات الحياتية | `plugins/wellbeing-advisory` |
+| ⭐ | نظام المعلم الجامعي الاحترافي، شرح وتقويم وتكيّف مع مستوى الطالب | `plugins/university-tutor` |
+| ⭐ | مكتبة البرومبتات الجامعية، القالب الموحد والأمثلة الجاهزة | `plugins/university-prompts` |
+| ⭐ | نظام معلم الرسم والتلوين والتصميم ثلاثي الأبعاد، وأوامر الصور عالية الجودة | `plugins/art-3d-teacher` |
+| ⭐ | نظام المستشار العلمي والطبي والهندسي متعدد التخصصات | `plugins/science-consultant` |
+| ⭐ | نظام مدير التسويق والاستراتيجية وهندسة المتطلبات | `plugins/marketing-os` |
+| ⭐ | 20 مهارة في التسويق والاستراتيجية (1-20). | `plugins/growth-marketing` |
+| ⭐ | 20 مهارة في المحتوى والإعلانات (21-40). | `plugins/growth-content` |
+| ⭐ | 20 مهارة في وسائل التواصل الاجتماعي (41-60). | `plugins/growth-social` |
+| ⭐ | 20 مهارة في المبيعات والعملاء (61-80). | `plugins/growth-sales` |
+| ⭐ | 20 مهارة في التحليل والتقارير (81-100). | `plugins/growth-analytics` |
+| ⭐ | 40 مهارة في الوظائف والعمل المهني (101-140). | `plugins/pro-career-work` |
+| ⭐ | 40 مهارة في إدارة الأعمال (141-180). | `plugins/pro-business-admin` |
+| ⭐ | 40 مهارة في البحث والأدوات المتقدمة (181-220). | `plugins/pro-advanced-tools` |
+| ⭐ | 30 مهارة في الذكاء التشغيلي والأدوار (221-250). | `plugins/pro-smart-modes` |
 | ⭐ | قصص الأطفال المصورة: من الفكرة إلى PDF مقاس A5 جاهز للطباعة | `plugins/kids-storybook` |
 | 1 | رسالة الماجستير: Machine Unlearning في LLMs | `plugins/thesis-machine-unlearning` |
 | 2 | سير العمل البحثي في Claude | `plugins/research-workflow` |
@@ -74,6 +88,8 @@
 القائمة الكاملة في [FEATURES.md](FEATURES.md).
 
 ## ملفات مهمة
+
+- [docs/prompts/](docs/prompts/): النصوص الأصلية الكاملة للبرومبتات (المعلم الجامعي، معلم الرسم و3D، المستشار العلمي، نظام التسويق، مكتبة البرومبتات الجامعية، قائمة الـ250 ميزة) لنسخها في Project Instructions.
 
 - [docs/plan-guide.md](docs/plan-guide.md): الخطة المدفوعة المناسبة للرسالة، وكيف تفعّل كل ميزة.
 - [docs/thesis-project-instructions.md](docs/thesis-project-instructions.md): تعليمات جاهزة لمشروع الرسالة في Claude.

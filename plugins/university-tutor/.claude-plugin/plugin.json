@@ -1,0 +1,8 @@
+{
+  "name": "university-tutor",
+  "description": "نظام المعلم الجامعي الاحترافي، شرح وتقويم وتكيّف مع مستوى الطالب",
+  "version": "1.0.0",
+  "author": {
+    "name": "asdyameb-ui"
+  }
+}

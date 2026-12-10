@@ -1,4 +1,100 @@
-# فهرس الميزات (1350)
+# فهرس الميزات (1600)
+
+## university-tutor
+
+نظام المعلم الجامعي الاحترافي، شرح وتقويم وتكيّف مع مستوى الطالب
+
+- **tutor-advanced**
+- **tutor-analyze**
+- **tutor-correct**
+- **tutor-explain**
+- **tutor-feynman**
+- **tutor-flashcards**
+- **tutor-lesson**
+- **tutor-progress**
+- **tutor-quiz**
+- **tutor-research**
+- **tutor-review**
+- **tutor-simple**
+- **tutor-simulation**
+- **tutor-socratic**
+- **tutor-study-plan**
+- **university-tutor-system**
+
+## university-prompts
+
+مكتبة البرومبتات الجامعية، القالب الموحد والأمثلة الجاهزة
+
+- **answer-grading-prompt**
+- **code-analysis-prompt**
+- **concept-explain-prompt**
+- **interview-prep-prompt**
+- **lecture-summary-prompt**
+- **math-solution-prompt**
+- **practice-exam-prompt**
+- **presentation-prompt**
+- **prompt-list-converter**
+- **study-plan-prompt**
+- **university-assistant-project-setup**
+- **university-prompt-template**
+- **university-research-prompt**
+
+## science-consultant
+
+نظام المستشار العلمي والطبي والهندسي متعدد التخصصات
+
+- **sci-advanced**
+- **sci-analyze**
+- **sci-critique**
+- **sci-decision**
+- **sci-doctor-prep**
+- **sci-engineering**
+- **sci-explain**
+- **sci-health-info**
+- **sci-neuroscience**
+- **sci-next-step**
+- **sci-plan**
+- **sci-programming**
+- **sci-psychology**
+- **sci-quiz-me**
+- **sci-research**
+- **sci-simplify**
+- **sci-socratic**
+- **sci-summary**
+- **science-consultant-system**
+
+## marketing-os
+
+نظام مدير التسويق والاستراتيجية وهندسة المتطلبات
+
+- **marketing-os-system**
+- **mkt-ads**
+- **mkt-analyze**
+- **mkt-audience**
+- **mkt-automation**
+- **mkt-campaign**
+- **mkt-catalog-1000**
+- **mkt-competitors**
+- **mkt-content**
+- **mkt-experiment**
+- **mkt-ideas**
+- **mkt-improve**
+- **mkt-kpi**
+- **mkt-market**
+- **mkt-marketing-plan**
+- **mkt-mvp**
+- **mkt-offer**
+- **mkt-prd**
+- **mkt-promo-plan**
+- **mkt-report**
+- **mkt-requirements**
+- **mkt-retention**
+- **mkt-review**
+- **mkt-risks**
+- **mkt-sales**
+- **mkt-scale**
+- **mkt-strategy**
+- **mkt-tasks**
 
 ## kids-storybook
 
@@ -12,6 +108,33 @@
 - **storybook-svg-illustrator**
 - **values-scene-bank**
 - **values-story-writer**
+
+## art-3d-teacher
+
+نظام معلم الرسم والتلوين والتصميم ثلاثي الأبعاد، وأوامر الصور عالية الجودة
+
+- **art-3d-lighting**
+- **art-3d-skill**
+- **art-3d-teacher-system**
+- **art-anatomy**
+- **art-basics**
+- **art-blender**
+- **art-character**
+- **art-client-simulation**
+- **art-color-palette**
+- **art-coloring**
+- **art-drawing-exercise**
+- **art-export**
+- **art-image-critique**
+- **art-image-improve**
+- **art-image-prompt**
+- **art-learning-plan**
+- **art-light-shadow**
+- **art-material**
+- **art-perspective**
+- **art-pro-critique**
+- **art-render**
+- **art-skill-test**
 
 ## 1. رسالة الماجستير: Machine Unlearning في نماذج اللغة الكبيرة (`thesis-machine-unlearning`)
 
@@ -1551,4 +1674,281 @@
 1348. **find-professional-help**: إيجاد مختص نفسي مناسب
 1349. **expat-life-advice**: استشارات الغربة والعيش في بلد آخر
 1350. **global-perspectives**: استشارة بمنظور عالمي متعدد الثقافات
+
+## 64. التسويق والاستراتيجية (1-20) (`growth-marketing`)
+
+1351. **target-market-analysis**: تحليل السوق المستهدف
+1352. **customer-segments-analysis**: تحليل شرائح العملاء
+1353. **ideal-customer-persona**: إنشاء شخصية العميل المثالي
+1354. **competitor-analysis**: تحليل المنافسين
+1355. **growth-swot-analysis**: تحليل نقاط القوة والضعف والفرص والتهديدات
+1356. **unique-value-proposition**: تحديد العرض الفريد
+1357. **growth-brand-strategy**: بناء استراتيجية العلامة التجارية
+1358. **go-to-market-strategy**: إنشاء استراتيجية الدخول إلى السوق
+1359. **annual-marketing-plan**: إعداد خطة تسويق سنوية
+1360. **monthly-marketing-plan**: إعداد خطة تسويق شهرية
+1361. **weekly-marketing-plan**: إعداد خطة تسويق أسبوعية
+1362. **growth-roadmap**: بناء استراتيجية النمو
+1363. **marketing-objectives**: تحديد أهداف التسويق
+1364. **marketing-kpis**: تحديد مؤشرات الأداء الرئيسية
+1365. **customer-journey-map**: إعداد خريطة رحلة العميل
+1366. **customer-behavior-analysis**: تحليل سلوك العملاء
+1367. **customer-needs-discovery**: اكتشاف احتياجات العملاء
+1368. **new-market-opportunities**: تحديد فرص الأسواق الجديدة
+1369. **product-sellability**: تقييم قابلية المنتج للبيع
+1370. **geographic-expansion**: بناء استراتيجية التوسع الجغرافي
+
+## 65. المحتوى والإعلانات (21-40) (`growth-content`)
+
+1371. **social-media-posts**: كتابة منشورات وسائل التواصل الاجتماعي
+1372. **content-calendar**: إنشاء تقويم محتوى
+1373. **article-writing**: كتابة المقالات
+1374. **marketing-copy**: كتابة النصوص التسويقية
+1375. **paid-ads-copy**: كتابة الإعلانات الممولة
+1376. **headline-writer**: كتابة العناوين الجذابة
+1377. **product-descriptions**: كتابة وصف المنتجات
+1378. **landing-page-copy**: كتابة صفحات الهبوط
+1379. **marketing-emails**: كتابة رسائل البريد التسويقية
+1380. **customer-sms**: كتابة الرسائل النصية للعملاء
+1381. **short-video-scripts**: كتابة نصوص الفيديوهات القصيرة
+1382. **video-ad-scripts**: كتابة نصوص الإعلانات المرئية
+1383. **content-ideas**: إنشاء أفكار المحتوى
+1384. **content-repurposing**: تحويل فكرة واحدة إلى محتوى متعدد
+1385. **platform-adaptation**: إعادة صياغة المحتوى حسب المنصة
+1386. **content-simplifier**: تبسيط المحتوى للجمهور العام
+1387. **article-to-posts**: تحويل المقال إلى منشورات
+1388. **video-to-content**: تحويل الفيديو إلى نص ومحتوى
+1389. **customer-faq**: إنشاء أسئلة وأجوبة للعملاء
+1390. **cta-writer**: إنشاء دعوات لاتخاذ إجراء
+
+## 66. وسائل التواصل الاجتماعي (41-60) (`growth-social`)
+
+1391. **instagram-strategy**: إدارة استراتيجية Instagram
+1392. **tiktok-strategy**: إدارة استراتيجية TikTok
+1393. **youtube-strategy**: إدارة استراتيجية YouTube
+1394. **linkedin-strategy**: إدارة استراتيجية LinkedIn
+1395. **x-strategy**: إدارة استراتيجية X
+1396. **facebook-strategy**: إدارة استراتيجية Facebook
+1397. **best-posting-times**: تحليل أفضل أوقات النشر
+1398. **hashtags-keywords**: اقتراح الوسوم والكلمات المفتاحية
+1399. **post-performance-analysis**: تحليل أداء المنشورات
+1400. **viral-content-discovery**: اكتشاف المحتوى الفيروسي
+1401. **short-video-ideas**: إنشاء أفكار الفيديوهات القصيرة
+1402. **comment-replies**: إدارة الردود على التعليقات
+1403. **dm-management**: إدارة الرسائل الخاصة
+1404. **leads-from-comments**: اكتشاف العملاء المحتملين من التعليقات
+1405. **influencer-campaigns**: بناء حملات المؤثرين
+1406. **influencer-evaluation**: تقييم المؤثرين
+1407. **interactive-contests**: إنشاء مسابقات تفاعلية
+1408. **community-management**: إدارة المجتمع الرقمي
+1409. **brand-reputation-monitoring**: مراقبة سمعة العلامة التجارية
+1410. **trend-discovery**: اكتشاف التوجهات الجديدة
+
+## 67. المبيعات والعملاء (61-80) (`growth-sales`)
+
+1411. **lead-tracking-system**: إنشاء نظام متابعة العملاء المحتملين
+1412. **lead-qualification**: تأهيل العملاء المحتملين
+1413. **lead-prioritization**: ترتيب العملاء حسب الأولوية
+1414. **sales-messages**: كتابة رسائل المبيعات
+1415. **price-quotes**: كتابة عروض الأسعار
+1416. **custom-business-offers**: إنشاء عروض تجارية مخصصة
+1417. **sales-call-scripts**: إعداد نصوص المكالمات البيعية
+1418. **sales-call-simulation**: محاكاة مكالمات المبيعات
+1419. **objection-handling**: الرد على اعتراضات العملاء
+1420. **product-recommendation**: اقتراح المنتجات المناسبة للعميل
+1421. **deal-win-probability**: التنبؤ باحتمالية إتمام البيع
+1422. **deal-pipeline-stages**: إدارة مراحل الصفقات
+1423. **follow-up-messages**: إنشاء رسائل المتابعة
+1424. **win-back-customers**: استعادة العملاء غير النشطين
+1425. **lost-deals-analysis**: تحليل أسباب خسارة الصفقات
+1426. **loyalty-program**: بناء برنامج ولاء العملاء
+1427. **referral-program**: إنشاء برامج الإحالة
+1428. **customer-satisfaction**: قياس رضا العملاء
+1429. **complaints-analysis**: تحليل شكاوى العملاء
+1430. **support-knowledge-base**: إنشاء قاعدة معرفة لخدمة العملاء
+
+## 68. التحليل والتقارير (81-100) (`growth-analytics`)
+
+1431. **sales-data-analysis**: تحليل بيانات المبيعات
+1432. **marketing-roi**: تحليل عائد الاستثمار التسويقي
+1433. **cac-analysis**: تحليل تكلفة اكتساب العميل
+1434. **clv-analysis**: تحليل القيمة الدائمة للعميل
+1435. **conversion-rate-analysis**: تحليل معدل التحويل
+1436. **campaign-performance**: تحليل أداء الحملات
+1437. **channel-comparison**: مقارنة القنوات التسويقية
+1438. **management-reports**: إنشاء تقارير الإدارة
+1439. **weekly-reports**: إنشاء التقارير الأسبوعية
+1440. **monthly-reports**: إنشاء التقارير الشهرية
+1441. **data-trends**: اكتشاف الاتجاهات في البيانات
+1442. **report-error-detection**: اكتشاف الأخطاء في التقارير
+1443. **growth-data-cleaning**: تنظيف البيانات
+1444. **excel-summary**: تلخيص ملفات Excel
+1445. **financial-tables-analysis**: تحليل الجداول المالية
+1446. **kpi-dashboards**: إنشاء لوحات مؤشرات الأداء
+1447. **sales-forecast**: بناء توقعات المبيعات
+1448. **price-scenarios**: تحليل سيناريوهات الأسعار
+1449. **data-driven-improvements**: اقتراح تحسينات مبنية على البيانات
+1450. **executive-recommendations**: إنشاء توصيات تنفيذية تلقائية
+
+## 69. الوظائف والعمل المهني (101-140) (`pro-career-work`)
+
+1451. **cv-creation**: إنشاء السيرة الذاتية
+1452. **cv-optimization-for-job**: تحسين السيرة الذاتية للوظيفة
+1453. **cover-letter**: كتابة الخطاب التعريفي
+1454. **job-search-matching**: البحث عن الوظائف المناسبة
+1455. **cv-jd-matching**: مطابقة السيرة الذاتية مع الوصف الوظيفي
+1456. **job-requirements-analysis**: تحليل متطلبات الوظائف
+1457. **job-applications-tracking**: تتبع طلبات التوظيف
+1458. **recruiter-outreach**: كتابة رسائل التواصل مع مسؤولي التوظيف
+1459. **interview-preparation**: التحضير للمقابلات
+1460. **interview-simulation**: محاكاة مقابلات العمل
+1461. **interview-answers-analysis**: تحليل إجابات المقابلة
+1462. **tough-questions-answers**: إعداد إجابات الأسئلة الصعبة
+1463. **pro-salary-negotiation**: التفاوض على الراتب
+1464. **job-offers-comparison**: مقارنة عروض العمل
+1465. **employment-contract-review**: تحليل عقود العمل
+1466. **linkedin-profile**: إنشاء ملف LinkedIn احترافي
+1467. **linkedin-posts**: كتابة منشورات LinkedIn المهنية
+1468. **career-development-plan**: بناء خطة تطوير مهني
+1469. **market-skills**: تحديد المهارات المطلوبة للسوق
+1470. **personal-learning-plan**: إنشاء خطة تعلم شخصية
+1471. **skills-gap-analysis**: تحليل فجوة المهارات
+1472. **professional-certifications**: اقتراح الشهادات المهنية
+1473. **daily-tasks-organizer**: تنظيم المهام اليومية
+1474. **time-management**: إدارة الوقت
+1475. **prioritization**: تحديد الأولويات
+1476. **work-schedule**: إنشاء جدول العمل
+1477. **meeting-minutes**: إعداد محاضر الاجتماعات
+1478. **meeting-summary**: تلخيص الاجتماعات
+1479. **meeting-action-items**: استخراج المهام من الاجتماعات
+1480. **task-completion-tracking**: متابعة إنجاز المهام
+1481. **work-messages**: كتابة رسائل العمل
+1482. **professional-reports**: كتابة التقارير المهنية
+1483. **presentations**: إنشاء عروض تقديمية
+1484. **project-plans**: إعداد خطط المشاريع
+1485. **project-task-breakdown**: تقسيم المشاريع إلى مهام
+1486. **task-duration-estimate**: تقدير مدة المهام
+1487. **project-risks-detection**: اكتشاف مخاطر المشاريع
+1488. **pro-risk-register**: إنشاء سجل المخاطر
+1489. **project-progress-tracking**: متابعة تقدم المشاريع
+1490. **project-status-report**: إعداد تقارير حالة المشروع
+
+## 70. إدارة الأعمال (141-180) (`pro-business-admin`)
+
+1491. **pro-business-plan**: إنشاء خطة عمل
+1492. **business-model**: إنشاء نموذج العمل التجاري
+1493. **revenue-model-analysis**: تحليل نموذج الإيرادات
+1494. **new-income-streams**: اقتراح مصادر دخل جديدة
+1495. **product-service-development**: تطوير المنتجات والخدمات
+1496. **product-pricing-analysis**: تحليل تسعير المنتجات
+1497. **pro-pricing-strategy**: بناء استراتيجية التسعير
+1498. **bundle-offers**: إنشاء عروض الباقات
+1499. **promotional-offers**: تصميم العروض الترويجية
+1500. **product-profitability**: تحليل ربحية المنتجات
+1501. **budget-preparation**: إعداد الميزانية
+1502. **expense-analysis**: تحليل المصروفات
+1503. **cost-cutting**: تقليل التكاليف
+1504. **pro-cash-flow-forecast**: إعداد توقعات التدفق النقدي
+1505. **break-even**: تحليل نقطة التعادل
+1506. **company-policies**: إنشاء سياسات الشركة
+1507. **operating-procedures**: كتابة إجراءات التشغيل
+1508. **process-documentation**: توثيق العمليات
+1509. **workflow-improvement**: تحسين سير العمل
+1510. **repetitive-process-discovery**: اكتشاف العمليات المتكررة
+1511. **admin-automation**: أتمتة المهام الإدارية
+1512. **checklists**: إنشاء قوائم التحقق
+1513. **supplier-management**: إدارة الموردين
+1514. **supplier-evaluation**: تقييم الموردين
+1515. **quotes-comparison**: مقارنة عروض الأسعار
+1516. **pro-inventory-management**: إدارة المخزون
+1517. **demand-forecasting**: التنبؤ بالطلب
+1518. **slow-moving-products**: تحديد المنتجات البطيئة
+1519. **inventory-reports**: إنشاء تقارير المخزون
+1520. **staffing-plan**: تخطيط التوظيف
+1521. **pro-job-description**: كتابة الوصف الوظيفي
+1522. **employee-interview-questions**: إعداد أسئلة مقابلات الموظفين
+1523. **employee-performance**: تقييم أداء الموظفين
+1524. **incentive-plans**: إنشاء خطط الحوافز
+1525. **employee-training-plan**: بناء خطة تدريب الموظفين
+1526. **internal-knowledge**: إدارة المعرفة الداخلية
+1527. **pro-employee-handbook**: إنشاء دليل الموظف
+1528. **team-productivity**: تحليل إنتاجية الفريق
+1529. **team-task-allocation**: توزيع المهام على الفريق
+1530. **cross-department-coordination**: تنسيق العمل بين الأقسام
+
+## 71. البحث والأدوات المتقدمة (181-220) (`pro-advanced-tools`)
+
+1531. **deep-web-research**: البحث العميق في الإنترنت
+1532. **information-verification**: التحقق من صحة المعلومات
+1533. **source-comparison**: مقارنة المصادر
+1534. **file-information-extraction**: استخراج المعلومات من الملفات
+1535. **pdf-analysis**: تحليل ملفات PDF
+1536. **image-chart-analysis**: تحليل الصور والمخططات
+1537. **audio-analysis**: تحليل التسجيلات الصوتية
+1538. **meeting-transcription**: تفريغ الاجتماعات الصوتية
+1539. **document-translation**: ترجمة المستندات
+1540. **books-reports-summary**: تلخيص الكتب والتقارير
+1541. **database-creation**: إنشاء قواعد بيانات
+1542. **company-docs-search**: البحث في مستندات الشركة
+1543. **knowledge-library**: إنشاء مكتبة معرفة
+1544. **project-info-retrieval**: استرجاع المعلومات من المشاريع
+1545. **email-connect**: ربط البريد الإلكتروني
+1546. **calendar-analysis**: تحليل التقويم والمواعيد
+1547. **smart-reminders**: إنشاء تذكيرات ذكية
+1548. **google-drive-connect**: ربط Google Drive
+1549. **google-docs-connect**: ربط Google Docs
+1550. **google-sheets-connect**: ربط Google Sheets
+1551. **slack-connect**: ربط Slack
+1552. **notion-connect**: ربط Notion
+1553. **trello-connect**: ربط Trello
+1554. **asana-connect**: ربط Asana
+1555. **crm-tools-connect**: ربط أدوات إدارة العملاء
+1556. **ecommerce-tools-connect**: ربط أدوات التجارة الإلكترونية
+1557. **analytics-tools-connect**: ربط أدوات التحليلات
+1558. **multi-step-tasks**: تنفيذ المهام متعددة الخطوات
+1559. **specialized-agents**: إنشاء وكلاء متخصصين
+1560. **automated-workflow**: تشغيل سير عمل تلقائي
+1561. **pre-execution-testing**: اختبار النتائج قبل التنفيذ
+1562. **approval-before-sensitive-actions**: طلب الموافقة قبل الإجراءات الحساسة
+1563. **action-logging**: تسجيل جميع الإجراءات
+1564. **undo-changes**: التراجع عن التغييرات
+1565. **contradiction-detection**: كشف التناقضات
+1566. **error-checking**: التحقق من الأخطاء
+1567. **critical-answer-review**: مراجعة الإجابات نقديًا
+1568. **multiple-alternatives**: تقديم عدة بدائل
+1569. **assumptions-identification**: تحديد الافتراضات
+1570. **risks-identification**: تحديد المخاطر
+
+## 72. الذكاء التشغيلي والأدوار (221-250) (`pro-smart-modes`)
+
+1571. **confidence-estimation**: تقدير الثقة في الإجابة
+1572. **auto-clarifying-questions**: طرح أسئلة توضيحية تلقائية
+1573. **user-style-memory**: تذكر أسلوب المستخدم
+1574. **project-memory**: تذكر معلومات المشروع
+1575. **personal-templates**: إنشاء قوالب شخصية
+1576. **custom-instructions-builder**: بناء تعليمات مخصصة
+1577. **prompt-library**: إنشاء مكتبة أوامر جاهزة
+1578. **prompts-to-actions**: تحويل الأوامر إلى إجراءات
+1579. **goals-to-plans**: تحويل الأهداف إلى خطط
+1580. **plans-to-tasks**: تحويل الخطط إلى مهام
+1581. **deadline-monitoring**: مراقبة المواعيد النهائية
+1582. **smart-alerts**: إرسال تنبيهات ذكية
+1583. **next-step-suggestion**: اقتراح الخطوة التالية
+1584. **opportunity-discovery**: اكتشاف الفرص تلقائيًا
+1585. **daily-summary**: إنشاء ملخص يومي
+1586. **weekly-summary**: إنشاء ملخص أسبوعي
+1587. **executive-summary**: إنشاء ملخص تنفيذي
+1588. **information-prioritization**: ترتيب المعلومات حسب الأهمية
+1589. **role-based-answers**: تخصيص الإجابات حسب الدور الوظيفي
+1590. **mode-executive-advisor**: تشغيل وضع المستشار التنفيذي
+1591. **mode-marketing-manager**: تشغيل وضع مدير التسويق
+1592. **mode-sales-manager**: تشغيل وضع مدير المبيعات
+1593. **mode-project-manager**: تشغيل وضع مدير المشاريع
+1594. **mode-data-analyst**: تشغيل وضع محلل البيانات
+1595. **mode-hr-officer**: تشغيل وضع مسؤول الموارد البشرية
+1596. **mode-career-advisor**: تشغيل وضع مستشار الوظائف
+1597. **mode-commercial-lawyer**: تشغيل وضع المحامي التجاري
+1598. **mode-management-accountant**: تشغيل وضع المحاسب الإداري
+1599. **mode-personal-trainer**: تشغيل وضع المدرب الشخصي
+1600. **mode-strategy-researcher**: تشغيل وضع الباحث الاستراتيجي
 

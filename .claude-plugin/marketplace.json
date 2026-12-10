@@ -4,14 +4,44 @@
     "name": "asdyameb-ui"
   },
   "metadata": {
-    "description": "1350 مهارة لـ Claude في 63 مجموعة",
+    "description": "1600 مهارة لـ Claude في 72 مجموعة",
     "version": "2.0.0"
   },
   "plugins": [
     {
+      "name": "university-tutor",
+      "source": "./plugins/university-tutor",
+      "description": "نظام المعلم الجامعي الاحترافي، شرح وتقويم وتكيّف مع مستوى الطالب",
+      "version": "1.0.0"
+    },
+    {
+      "name": "university-prompts",
+      "source": "./plugins/university-prompts",
+      "description": "مكتبة البرومبتات الجامعية، القالب الموحد والأمثلة الجاهزة",
+      "version": "1.0.0"
+    },
+    {
+      "name": "science-consultant",
+      "source": "./plugins/science-consultant",
+      "description": "نظام المستشار العلمي والطبي والهندسي متعدد التخصصات",
+      "version": "1.0.0"
+    },
+    {
+      "name": "marketing-os",
+      "source": "./plugins/marketing-os",
+      "description": "نظام مدير التسويق والاستراتيجية وهندسة المتطلبات",
+      "version": "1.0.0"
+    },
+    {
       "name": "kids-storybook",
       "source": "./plugins/kids-storybook",
       "description": "صناعة كتب قصص أطفال مصورة بالعربية من الفكرة إلى PDF مقاس A5 جاهز للطباعة: شخصية ثابتة من صورة، قصة تربوية بلا وعظ، رسوم، ومراجعة.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "art-3d-teacher",
+      "source": "./plugins/art-3d-teacher",
+      "description": "نظام معلم الرسم والتلوين والتصميم ثلاثي الأبعاد، وأوامر الصور عالية الجودة",
       "version": "1.0.0"
     },
     {
@@ -390,6 +420,60 @@
       "name": "wellbeing-advisory",
       "source": "./plugins/wellbeing-advisory",
       "description": "25 مهارة في الدعم النفسي والاستشارات الحياتية.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "growth-marketing",
+      "source": "./plugins/growth-marketing",
+      "description": "20 مهارة في التسويق والاستراتيجية (1-20).",
+      "version": "1.0.0"
+    },
+    {
+      "name": "growth-content",
+      "source": "./plugins/growth-content",
+      "description": "20 مهارة في المحتوى والإعلانات (21-40).",
+      "version": "1.0.0"
+    },
+    {
+      "name": "growth-social",
+      "source": "./plugins/growth-social",
+      "description": "20 مهارة في وسائل التواصل الاجتماعي (41-60).",
+      "version": "1.0.0"
+    },
+    {
+      "name": "growth-sales",
+      "source": "./plugins/growth-sales",
+      "description": "20 مهارة في المبيعات والعملاء (61-80).",
+      "version": "1.0.0"
+    },
+    {
+      "name": "growth-analytics",
+      "source": "./plugins/growth-analytics",
+      "description": "20 مهارة في التحليل والتقارير (81-100).",
+      "version": "1.0.0"
+    },
+    {
+      "name": "pro-career-work",
+      "source": "./plugins/pro-career-work",
+      "description": "40 مهارة في الوظائف والعمل المهني (101-140).",
+      "version": "1.0.0"
+    },
+    {
+      "name": "pro-business-admin",
+      "source": "./plugins/pro-business-admin",
+      "description": "40 مهارة في إدارة الأعمال (141-180).",
+      "version": "1.0.0"
+    },
+    {
+      "name": "pro-advanced-tools",
+      "source": "./plugins/pro-advanced-tools",
+      "description": "40 مهارة في البحث والأدوات المتقدمة (181-220).",
+      "version": "1.0.0"
+    },
+    {
+      "name": "pro-smart-modes",
+      "source": "./plugins/pro-smart-modes",
+      "description": "30 مهارة في الذكاء التشغيلي والأدوار (221-250).",
       "version": "1.0.0"
     }
   ]
