@@ -39,6 +39,12 @@
 - **university-prompt-template**
 - **university-research-prompt**
 
+## typography-fonts
+
+الخطوط والطباعة العربية: 15 خطًا مجانيًا مضمّنًا، مزاوجة، ترخيص، وتضمين في المواقع وPDF وWord.
+
+- **typography-fonts**
+
 ## science-consultant
 
 نظام المستشار العلمي والطبي والهندسي متعدد التخصصات
@@ -62,6 +68,12 @@
 - **sci-socratic**
 - **sci-summary**
 - **science-consultant-system**
+
+## rapid-understanding-search
+
+الفهم السريع والبحث الذكي والإجابات الصحيحة المتحقق منها.
+
+- **rapid-understanding-search**
 
 ## premium-ui-design
 
@@ -114,6 +126,18 @@
 - **storybook-svg-illustrator**
 - **values-scene-bank**
 - **values-story-writer**
+
+## explanatory-analytical-intelligence
+
+الذكاء التفسيري والذكاء التحليلي: الشرح المتدرج وتفكيك المشكلات واتخاذ القرار.
+
+- **explanatory-analytical-intelligence**
+
+## business-analytics-pro
+
+تحليل بيانات الأعمال الاحترافي: مؤشرات، باريتو، RFM، الاحتفاظ بالعملاء، التوقع، وسكربت تحليل جاهز.
+
+- **business-analytics-pro**
 
 ## art-3d-teacher
 

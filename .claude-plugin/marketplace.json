@@ -21,9 +21,21 @@
       "version": "1.0.0"
     },
     {
+      "name": "typography-fonts",
+      "source": "./plugins/typography-fonts",
+      "description": "الخطوط والطباعة العربية: 15 خطًا مجانيًا مضمّنًا، مزاوجة، ترخيص، وتضمين في المواقع وPDF وWord.",
+      "version": "1.0.0"
+    },
+    {
       "name": "science-consultant",
       "source": "./plugins/science-consultant",
       "description": "نظام المستشار العلمي والطبي والهندسي متعدد التخصصات",
+      "version": "1.0.0"
+    },
+    {
+      "name": "rapid-understanding-search",
+      "source": "./plugins/rapid-understanding-search",
+      "description": "الفهم السريع والبحث الذكي والإجابات الصحيحة المتحقق منها.",
       "version": "1.0.0"
     },
     {
@@ -42,6 +54,18 @@
       "name": "kids-storybook",
       "source": "./plugins/kids-storybook",
       "description": "صناعة كتب قصص أطفال مصورة بالعربية من الفكرة إلى PDF مقاس A5 جاهز للطباعة: شخصية ثابتة من صورة، قصة تربوية بلا وعظ، رسوم، ومراجعة.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "explanatory-analytical-intelligence",
+      "source": "./plugins/explanatory-analytical-intelligence",
+      "description": "الذكاء التفسيري والذكاء التحليلي: الشرح المتدرج وتفكيك المشكلات واتخاذ القرار.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "business-analytics-pro",
+      "source": "./plugins/business-analytics-pro",
+      "description": "تحليل بيانات الأعمال الاحترافي: مؤشرات، باريتو، RFM، الاحتفاظ بالعملاء، التوقع، وسكربت تحليل جاهز.",
       "version": "1.0.0"
     },
     {
