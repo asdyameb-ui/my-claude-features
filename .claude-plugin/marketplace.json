@@ -27,6 +27,12 @@
       "version": "1.0.0"
     },
     {
+      "name": "tool-integration-hub",
+      "source": "./plugins/tool-integration-hub",
+      "description": "ربط Claude بأي أداة أو برنامج أو خدمة عند الطلب: موصلات، متصفح، كمبيوتر، API، وأتمتة.",
+      "version": "1.0.0"
+    },
+    {
       "name": "science-consultant",
       "source": "./plugins/science-consultant",
       "description": "نظام المستشار العلمي والطبي والهندسي متعدد التخصصات",
@@ -45,6 +51,12 @@
       "version": "1.0.0"
     },
     {
+      "name": "premium-sources-research",
+      "source": "./plugins/premium-sources-research",
+      "description": "البحث من أرفع المصادر الموثوقة حسب المجال مع دليل مصادر وتقييم واستشهاد.",
+      "version": "1.0.0"
+    },
+    {
       "name": "marketing-os",
       "source": "./plugins/marketing-os",
       "description": "نظام مدير التسويق والاستراتيجية وهندسة المتطلبات",
@@ -60,6 +72,12 @@
       "name": "explanatory-analytical-intelligence",
       "source": "./plugins/explanatory-analytical-intelligence",
       "description": "الذكاء التفسيري والذكاء التحليلي: الشرح المتدرج وتفكيك المشكلات واتخاذ القرار.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "context-mastery",
+      "source": "./plugins/context-mastery",
+      "description": "إتقان فهم السؤال والسياق بطلاقة، فهم اللهجات، معالجة الغموض، وبروتوكول الإدراك العالي.",
       "version": "1.0.0"
     },
     {

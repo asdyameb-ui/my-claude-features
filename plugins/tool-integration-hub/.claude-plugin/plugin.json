@@ -1,0 +1,8 @@
+{
+  "name": "tool-integration-hub",
+  "description": "ربط Claude بأي أداة أو برنامج أو خدمة عند الطلب: موصلات، متصفح، كمبيوتر، API، وأتمتة.",
+  "version": "1.0.0",
+  "author": {
+    "name": "asdyameb-ui"
+  }
+}
