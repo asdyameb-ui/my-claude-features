@@ -81,6 +81,39 @@
 
 - **rapid-understanding-search**
 
+## rafeed-dev-kit
+
+عدة تطوير مشروع رفيد (Flutter وصحي): قواعد CLAUDE.md، و25 مهارة، و15 خطافًا تلقائيًا، و10 أوامر سريعة، و10 وكلاء فرعيين، وأدلة الموصلات والإعدادات.
+
+- **accessibility-review**
+- **android-signed-release**
+- **arabic-rtl-check**
+- **crisp-dm-report**
+- **cytoscape-graph**
+- **daily-progress-report**
+- **dart-test-writer**
+- **demo-video-script**
+- **drift-table-migration**
+- **drug-dictionary-add**
+- **english-translation**
+- **extractor-accuracy**
+- **feature-slide**
+- **flutter-build-preview**
+- **gradle-error-fixer**
+- **huggingface-publish**
+- **medical-safety-check**
+- **n8n-workflow-builder**
+- **rafeed-connectors-guide**
+- **rafeed-project-rules**
+- **rafeed-screen**
+- **rafeed-settings-setup**
+- **readme-updater**
+- **reference-entry**
+- **reference-terms-review**
+- **tflite-convert**
+- **voice-phrase**
+- **yemeni-offer**
+
 ## premium-ui-design
 
 تصميم واجهات حصرية ومميزة بالعربية: 12 اتجاهًا بصريًا، نظام تصميم، طباعة عربية، قائمة صقل، وقالب بداية مختبر.
